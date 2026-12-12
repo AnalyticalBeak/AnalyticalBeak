@@ -1,37 +1,38 @@
-# Hi, I'm Abdul Waheed Samsodien 👋
-### Entry-Level Data Analyst | Power BI | SQL | Python | Data Modeling
+# Hi, I’m Abdul Waheed Samsodien
+### Entry Level Data Analyst – Power BI, SQL, Python & Data Modeller
 📍 Western Cape, South Africa
 
-I design clean, executive-level interactive dashboards, relational databases, and data models to empower business stakeholders to dissect profit drivers, customer behavior, and growth trends.
+I create visually appealing interactive reports, relational database(s) and data models which allow business users to analyse key aspects of their business including where profits are coming from, how customers behave and what is driving business expansion.
 
 ---
 
-## 🌟 Featured Portfolio Project
+## 🌟 Featured Work
 
-### 🛒 MzansiRetail Analytics Engine (End-to-End Pipeline)
-> **Tools Used:** Python (ETL & Data Generation), PostgreSQL, DBeaver, SQL (CTEs, Window Functions, Views), Power BI Desktop, Power Query, DAX, Star Schema Modeling  
-> 🔗 **[Launch Interactive Power BI Report](https://app.powerbi.com/view?r=eyJrIjoiOGFiY2E3MWUtY2NjNi00Y2ZkLWIxMWItYTE5MmI0NjVlZjIxIiwidCI6IjMyZWIxYjBhLWMwMmItNDBjNC04MzNiLTU4MjMxNWFiOTMzNiJ9)** | 📁 **[View Project Repository](https://github.com/AnalyticalBeak/MzansiRetail-Analytics-Engine)**
+### 📊 MzansiRetail Analytics Engine – Full Solution
+> **Tools:** Python (for ETL processing and data creation), PostgreSQL, DBeaver, SQL (including Common Table Expressions, Window Functions and Views), Power BI Desktop, Power Query & DAX, Star Schema.  
+> 🔗 **[Open Interactive Power BI Report](https://app.powerbi.com/view?r=eyJrIjoiOGFiY2E3MWUtY2NjNi00Y2ZkLWIxMWItYTE5MmI0NjVlZjIxIiwidCI6IjMyZWIxYjBhLWMwMmItNDBjNC04MzNiLTU4MjMxNWFiOTMzNiJ9)** | 📁 **[Access Project Code](https://github.com/AnalyticalBeak/MzansiRetail-Analytics-Engine)**
 
-[![MzansiRetail Executive Dashboard Preview](https://raw.githubusercontent.com/AnalyticalBeak/MzansiRetail-Analytics-Engine/main/dashboard_preview.png)](https://app.powerbi.com/view?r=eyJrIjoiOGFiY2E3MWUtY2NjNi00Y2ZkLWIxMWItYTE5MmI0NjVlZjIxIiwidCI6IjMyZWIxYjBhLWMwMmItNDBjNC04MzNiLTU4MjMxNWFiOTMzNiJ9)
+[![Preview of MzansiRetail Executive Power BI Dashboard](https://raw.githubusercontent.com/AnalyticalBeak/MzansiRetail-Analytics-Engine/main/dashboard_preview.png)](https://app.powerbi.com/view?r=eyJrIjoiOGFiY2E3MWUtY2NjNi00Y2ZkLWIxMWItYTE5MmI0NjVlZjIxIiwidCI6IjMyZWIxYjBhLWMwMmItNDBjNC04MzNiLTU4MjMxNWFiOTMzNiJ9)
 
-- **Automated Python ETL & PostgreSQL Warehouse:** Built `etl_pipeline.py` to populate `retail_analytics_db` across a relational schema (`Transactions`, `Customers`, `Products`, `Stores`, and calendar dimensions).
-- **Analytical SQL Views & Segmentation:** Engineered `vw_customer_rfm` and `vw_store_sales_performance` using CTEs, `DENSE_RANK()`, date arithmetic, `COALESCE`, and `CASE` logic to evaluate store channels and classify buyers into actionable tiers (`VIP / Champions`, `Loyal Customer`, `At Risk / Churning`, `New / Potential`).
-- **Star Schema & Custom DAX Modeling:** Structured a 1:Many dimensional model with a dedicated `_Measures` table covering revenue, cost, profit, profit margin %, and order volume.
-- **Executive Interactive Dashboard:** Visualized regional and store-level retail performance with cross-filtering slicers, RFM metrics, and revenue/margin breakdowns.
+- **Automated ETL pipeline (Python) and PostgreSQL database** – Developed a Python script (“etl_pipeline.py”) to automatically load data into a relational database called ‘retail_analytics_db’ comprising of Transactions, Customers, Products and Stores (plus time related dimensions).
+- **SQL views and customer/ store analysis** – Created two SQL views (vw_customer_rfm and vw_store_sales_performance) using amongst other techniques Common Table Expressions, DENSE_RANK(), date functions, COALESCE and CASE statements to assess different store sales channels and segment customers into easily interpretable categories (VIP / Champions, Loyal Customer, At Risk / Churning and New / Potential).
+- **Star Schema** – developed and organised a dimensional data model (with a separate _Measures table) to hold measures such as sales revenue, costs, profits (and profit margin %) and number of orders.
+- **Interactive Executive Dashboard** – Produced an executive dashboard to analyse sales performance at both a geographical and store level. Filters were also added to enable cross filtering between different data sets. Further analysis included RFM customer analysis and sales revenue & margin analysis.
 
-### 📂 Earlier Standalone Builds (Archived / Previous Iterations)
-- 📊 **[Executive Retail Sales & Profitability Dashboard](https://github.com/AnalyticalBeak/PowerBI-Executive-Sales-Dashboard)** — Earlier Power BI Star Schema and DAX sales report merged into the unified *MzansiRetail Analytics Engine* workflow.
-- 🛍️ **[Customer Behaviour & RFM Analytics (PostgreSQL)](https://github.com/AnalyticalBeak/SQL-Customer-Behavior-RFM-Analytics)** — Earlier 4-table PostgreSQL RFM and channel analysis build incorporated into the unified pipeline.
-
----
-
-## 🛠️ Technical Stack
-- **Business Intelligence & Visualization:** Power BI Desktop, Power Query, DAX, Star Schema Modeling
-- **Data Querying, ETL & Management:** PostgreSQL, DBeaver, Python, SQL (CTEs, Window Functions, Views)
-- **Productivity & Collaboration:** Microsoft Excel, GitHub, Git
+### 📂 Previously Developed Projects (now archived)
+- **Executive Sales & Profit Analysis Dashboard (Power BI)** – Previously developed Power BI Star Schema and sales analysis report was combined into the above integrated MzansiRetail Analytics Engine solution.
+- **Customer Behaviour & RFM Analysis (PostgreSQL)** – Previously developed 4-table PostgreSQL database containing Customer Behaviour and RFM analysis was also integrated into the above solution.
 
 ---
 
-## 📫 Connect With Me
-- 💼 **LinkedIn:** [www.linkedin.com/in/abdul-waheed-samsodien](https://www.linkedin.com/in/abdul-waheed-samsodien)
-- 📧 **Email:** [abdulwaheedsamsodien@gmail.com](mailto:abdulwaheedsamsodien@gmail.com)
+## 🛠️ Technical Skills
+- **BI & Reporting** – Power BI Desktop, Power Query, DAX
+- **Database** – PostgreSQL, DBeaver
+- **Programming** – Python
+- **Office & Version control** – Microsoft Excel, GitHub, Git
+
+---
+
+## 📫 How to Contact Me
+- **LinkedIn** – [www.linkedin.com/in/abdul-waheed-samsodien](https://www.linkedin.com/in/abdul-waheed-samsodien)
+- **Email** – [abdulwaheedsamsodien@gmail.com](mailto:abdulwaheedsamsodien@gmail.com)
